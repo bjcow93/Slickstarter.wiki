@@ -2,12 +2,18 @@
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`username` | string | not null, unique
+`name` | string | not null
 `email` | string | not null, unique
 `image_url` | string |
 `about` | text | 
 `session token` | string | not null, unique
 `password digest` | string | not null
+
+## `Categories`
+column name | data type | details
+----------|-----------|-----------
+`id` | integer | primary key
+`name` | string | not null
 
 ## `Projects`
 column name | data type | details
@@ -19,7 +25,6 @@ column name | data type | details
 `category_id` | string | not null
 `funding goal` | integer | not null
 `total pledged` | integer | not null
-`reward_id` | integer | 
 `end_date` | datetime | not null
 
 
