@@ -13,7 +13,15 @@ column name | data type | details
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
+`user_id` | integer | not null
+`description` | text | not null
 `title` | string | not null, unique
+`category_id` | string | not null
+`funding goal` | integer | not null
+`total pledged` | integer | not null
+`reward_id` | integer | 
+`end_date` | datetime | not null
+
 
 ## `Backings`
 column name | data type | details
