@@ -36,13 +36,16 @@ column name | data type | details
 `user_id` | integer | not null
 `project_id` | integer | not null
 `pledge_amount` | integer | not null
+`reward_id` | integer | not null
 
 ## `Rewards`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
 `project_id` | integer | not null
-`pledge_amount` | integer | not null
+`require_pledge_amount` | integer | not null
+`title` | string | not null
+`description` | text | not null
 
 ## `Comments`
 column name | data type | details
