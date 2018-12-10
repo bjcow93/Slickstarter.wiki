@@ -14,6 +14,7 @@ column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
 `name` | string | not null
+`category_id` | integer | 
 
 ## `Projects`
 column name | data type | details
@@ -41,7 +42,7 @@ column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
 `project_id` | integer | not null
-`amount` | integer | not null
+`pledge_amount` | integer | not null
 
 ## `Comments`
 column name | data type | details
