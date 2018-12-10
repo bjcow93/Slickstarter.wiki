@@ -36,3 +36,4 @@ column name | data type | details
 `id` | integer | primary key
 `user_id` | integer | not null
 `project_id` | integer | not null
+`body` | text | not null
