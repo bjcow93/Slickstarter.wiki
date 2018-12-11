@@ -14,6 +14,7 @@
 * `DELETE /api/project/:id`
 ### `categories`
 * `GET /api/categories/:id`
+* `GET /api/categories`
 ### `backings`
 * `POST /api/pledge`
 * `PATCH /api/pledge/:id`
