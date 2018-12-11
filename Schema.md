@@ -46,7 +46,7 @@ column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
 `projectId` | integer | not null
-`requirePledgeAmount` | integer | not null
+`requiredPledgeAmount` | integer | not null
 `title` | string | not null
 `description` | text | not null
 
