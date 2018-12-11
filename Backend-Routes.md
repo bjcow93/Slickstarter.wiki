@@ -22,4 +22,3 @@
 * `GET /api/projects/:id/rewards`
 * `POST /api/projects/:id/rewards`
 * `DELETE /api/projects/:id/rewards/:id`
-* `PATCH /api/projects/:id/rewards/:id`
