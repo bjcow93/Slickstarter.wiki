@@ -60,7 +60,6 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    projectRegistration: ["Required field"],
     signup: ["Required field"],
   }
 }
