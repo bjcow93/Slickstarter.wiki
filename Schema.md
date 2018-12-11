@@ -5,7 +5,8 @@ column name | data type | details
 `name` | string | not null
 `email` | string | not null, unique
 `image_url` | string |
-`about` | text | 
+`biography` | text | 
+`website` | string |
 `session token` | string | not null, unique
 `password digest` | string | not null
 
