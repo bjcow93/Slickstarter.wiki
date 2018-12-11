@@ -4,6 +4,6 @@ Welcome to the Slickstarter wiki!
 
 + [MVP List](mvp-list)
 + [Database Schema](schema)
-+ [Sample State](routes)
-+ [Frontend Routes and Components](sample-state)
++ [Sample State](sample-state)
++ [Frontend Routes and Components](routes)
 + [Backend Routes](backend)
