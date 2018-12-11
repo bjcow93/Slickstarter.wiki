@@ -4,27 +4,26 @@ column name | data type | details
 `id` | integer | primary key
 `name` | string | not null
 `email` | string | not null, unique
-`session token` | string | not null, unique
-`password digest` | string | not null
+`sessionToken` | string | not null, unique
+`passwordDigest` | string | not null
 
 ## `Categories`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
 `name` | string | not null
-`category_id` | integer | 
 
 ## `Projects`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`user_id` | integer | not null
+`userId` | integer | not null
 `description` | text | not null
 `title` | string | not null, unique
-`category_id` | string | not null
-`funding goal` | integer | not null
-`total pledged` | integer | not null
-`end_date` | datetime | not null
+`fundingGoal` | integer | not null
+`totalPledged` | integer | not null
+`startDate` | datetime | not null
+`endDate` | datetime | not null
 
 ## `Projects-Categories`
 column name | data type | details
@@ -37,17 +36,17 @@ column name | data type | details
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`user_id` | integer | not null
-`project_id` | integer | not null
-`pledge_amount` | integer | not null
-`reward_id` | integer | not null
+`userId` | integer | not null
+`projectId` | integer | not null
+`pledgeAmount` | integer | not null
+`rewardId` | integer | not null
 
 ## `Rewards`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`project_id` | integer | not null
-`require_pledge_amount` | integer | not null
+`projectId` | integer | not null
+`requirePledgeAmount` | integer | not null
 `title` | string | not null
 `description` | text | not null
 
@@ -55,6 +54,6 @@ column name | data type | details
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`user_id` | integer | not null
-`project_id` | integer | not null
+`userId` | integer | not null
+`projectId` | integer | not null
 `body` | text | not null
