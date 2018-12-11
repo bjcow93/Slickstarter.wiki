@@ -1,10 +1,10 @@
 # MVP List
 Slickstarter is a crowdfunding platform that was built with the intent to help bring peoples' projects to life.
-### 1. Hosting on Heroku (12/11)
-### 2. New account creation, login, and guest/demo login (12/12)
+### 1. New account creation, login, and guest/demo login (12/12)
 * Users can sign up, sign in, log out
 * Users can use a demo login to test the site out
 * Users are only allowed access to certain features if logged in (creating & backing projects)
+### 2. Hosting on Heroku (12/13)
 ### 3. Projects (12/15)
 * Users can create/edit projects (if logged in)
 * Users can comment on projects 
