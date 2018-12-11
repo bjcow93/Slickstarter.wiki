@@ -17,7 +17,6 @@
 * `GET /api/categories`
 ### `backings`
 * `POST /api/pledge`
-* `PATCH /api/pledge/:id`
 * `DELETE /api/pledge/:id`
 ### `rewards`
 * `GET /api/projects/:project_id/rewards`
