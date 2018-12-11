@@ -26,7 +26,12 @@
         endDate: 12/25/2018
       }  
     },
-  
+    projectsCategories: {
+      1: {
+        projectId: 1,
+        categoryId: 2
+      }
+    },
     backings: {
       1: {
         id: 1,
