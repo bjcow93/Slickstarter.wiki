@@ -45,14 +45,6 @@
         title: 'Reward1',
         description: 'Sweet, sweet reward!'
       }
-    },
-    comments: {
-      1: {
-        id: 1,
-        user_id: 1,
-        project_id: 1,
-        body: 'Sick project man'
-      }
     }
   }
   ui: {
@@ -62,4 +54,5 @@
     login: ["Incorrect username/password combination"],
     signup: ["Required field"],
   }
+  session: { currentUserId: 1 }
 }
