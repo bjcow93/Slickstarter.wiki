@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
@@ -7,13 +7,13 @@ column name | data type | details
 `sessionToken` | string | not null, unique
 `passwordDigest` | string | not null
 
-## `Categories`
+## `categories`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
 `name` | string | not null
 
-## `Projects`
+## `projects`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
@@ -25,14 +25,14 @@ column name | data type | details
 `startDate` | datetime | not null
 `endDate` | datetime | not null
 
-## `Projects-Categories`
+## `projectsCategories`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
 `projectId` | integer |
 `categoryId` | integer |
 
-## `Backings`
+## `backings`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
@@ -41,7 +41,7 @@ column name | data type | details
 `pledgeAmount` | integer | not null
 `rewardId` | integer | not null
 
-## `Rewards`
+## `rewards`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
@@ -50,7 +50,7 @@ column name | data type | details
 `title` | string | not null
 `description` | text | not null
 
-## `Comments`
+## `comments`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
