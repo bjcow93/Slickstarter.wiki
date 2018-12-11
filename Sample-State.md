@@ -1,14 +1,14 @@
 ```{
   entities: {
     users: {
-      1: {
-        id: 1,
-        name: 'Ben Cowden',
-        email: 'ben@email.com',
-        imageUrl: 'imageurl.somewhere'
-        }
+     1: {
+       id: 1,
+       name: 'Ben Cowden',
+       email: 'ben@email.com',
+       imageUrl: 'imageurl.somewhere'
+      }
     },
-   categories: {
+    categories: {
       1: {
         id: 1,
         name: 'Games'
