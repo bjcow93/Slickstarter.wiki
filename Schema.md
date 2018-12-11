@@ -49,11 +49,3 @@ column name | data type | details
 `requiredPledgeAmount` | integer | not null
 `title` | string | not null
 `description` | text | not null
-
-## `comments`
-column name | data type | details
-----------|-----------|-----------
-`id` | integer | primary key
-`userId` | integer | not null
-`projectId` | integer | not null
-`body` | text | not null
