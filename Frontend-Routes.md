@@ -24,3 +24,4 @@
   * `ProjectUpdate`
 * `/projects/:projectId/rewards`
   * `RewardsIndex`
+    * `RewardsIndexItem`
