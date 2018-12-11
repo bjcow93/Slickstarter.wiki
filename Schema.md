@@ -4,9 +4,6 @@ column name | data type | details
 `id` | integer | primary key
 `name` | string | not null
 `email` | string | not null, unique
-`image_url` | string |
-`biography` | text | 
-`website` | string |
 `session token` | string | not null, unique
 `password digest` | string | not null
 
@@ -29,6 +26,12 @@ column name | data type | details
 `total pledged` | integer | not null
 `end_date` | datetime | not null
 
+## `Projects-Categories`
+column name | data type | details
+----------|-----------|-----------
+`id` | integer | primary key
+`projectId` | integer |
+`categoryId` | integer |
 
 ## `Backings`
 column name | data type | details
