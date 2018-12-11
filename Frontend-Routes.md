@@ -2,9 +2,9 @@
 * `/`
 * `/login`
 * `/signup`
-* `/projects/project_id`
-* `/categories/category_id`
+* `/projects/projectId`
+* `/categories/categoryId`
 * `/categories` (explore)
 * `/projects/new`
-* `/projects/project_id/edit`
-* `/projects/project_id/rewards`
+* `/projects/projectId/edit`
+* `/projects/projectId/rewards`
