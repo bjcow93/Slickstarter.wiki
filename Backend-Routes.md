@@ -9,15 +9,15 @@
 * `DELETE /api/session`
 ### `projects`
 * `GET /api/projects/:id`
-* `POST /api/project`
-* `PATCH /api/project/:id`
-* `DELETE /api/project/:id`
+* `POST /api/projects`
+* `PATCH /api/projects/:id`
+* `DELETE /api/projects/:id`
 ### `categories`
 * `GET /api/categories/:id`
 * `GET /api/categories`
 ### `backings`
-* `POST /api/pledge`
-* `DELETE /api/pledge/:id`
+* `POST /api/backings`
+* `DELETE /api/backings/:id`
 ### `rewards`
 * `GET /api/projects/:project_id/rewards`
 * `POST /api/projects/:project_id/rewards`
