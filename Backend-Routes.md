@@ -20,6 +20,6 @@
 * `PATCH /api/pledge/:id`
 * `DELETE /api/pledge/:id`
 ### `rewards`
-* `GET /api/projects/:id/rewards`
-* `POST /api/projects/:id/rewards`
-* `DELETE /api/projects/:id/rewards/:id`
+* `GET /api/projects/:project_id/rewards`
+* `POST /api/projects/:project_id/rewards`
+* `DELETE /api/projects/:project_id/rewards/:id`
