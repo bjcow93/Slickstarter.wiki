@@ -3,49 +3,70 @@ column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
 `name` | string | not null
-`email` | string | not null, unique
-`sessionToken` | string | not null, unique
-`passwordDigest` | string | not null
+`email` | string | not null, indexed, unique
+`session_token` | string | not null, indexed, unique
+`password_digest` | string | not null
+
+* index on email, session_token
+* users have many projects
+* users have many backings
 
 ## `categories`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`name` | string | not null
+`name` | string | not null, indexed,
+
+* index on name
+* a category belongs to a project
 
 ## `projects`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`userId` | integer | not null
+`user_id` | integer | not null, indexed
 `description` | text | not null
-`title` | string | not null, unique
-`fundingGoal` | integer | not null
-`totalPledged` | integer | not null
-`startDate` | datetime | not null
-`endDate` | datetime | not null
+`title` | string | not null, unique, indexed
+`funding_goal` | integer | not null
+`total_pledged` | integer | not null
+`start_date` | datetime | not null
+`end_date` | datetime | not null
+
+* index on user_id, title
+* projects belong to a user
+* a project has many backings
+* a project has many categories
+* a project has many rewards
 
 ## `projectsCategories`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`projectId` | integer |
-`categoryId` | integer |
+`project_id` | integer | not null, indexed
+`category_id` | integer | not null, indexed
+
+* index on project_id, category_id
 
 ## `backings`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`userId` | integer | not null
-`projectId` | integer | not null
-`pledgeAmount` | integer | not null
-`rewardId` | integer | not null
+`user_id` | integer | not null, indexed
+`project_id` | integer | not null, indexed
+`pledge_amount` | integer | not null
+
+* index on user_id, project_id
+* backings belong to a user
+* backings belong to a project
 
 ## `rewards`
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`projectId` | integer | not null
-`requiredPledgeAmount` | integer | not null
+`project_id` | integer | not null, indexed
+`required_pledge_amount` | integer | not null
 `title` | string | not null
 `description` | text | not null
+
+* index project_id
+* a reward belongs to a project
