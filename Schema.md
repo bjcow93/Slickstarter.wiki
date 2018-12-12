@@ -24,7 +24,7 @@ column name | data type | details
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`user_id` | integer | not null, indexed
+`user_id` | integer | foreign key, not null, indexed
 `description` | text | not null
 `title` | string | not null, unique, indexed
 `funding_goal` | integer | not null
@@ -42,8 +42,8 @@ column name | data type | details
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`project_id` | integer | not null, indexed
-`category_id` | integer | not null, indexed
+`project_id` | integer | foreign key, not null, indexed
+`category_id` | integer | foreign key, not null, indexed
 
 * index on project_id, category_id
 
@@ -51,8 +51,8 @@ column name | data type | details
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`user_id` | integer | not null, indexed
-`project_id` | integer | not null, indexed
+`user_id` | integer | foreign, key, not null, indexed
+`project_id` | integer | foreign key, not null, indexed
 `pledge_amount` | integer | not null
 
 * index on user_id, project_id
@@ -63,7 +63,7 @@ column name | data type | details
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`project_id` | integer | not null, indexed
+`project_id` | integer | foreign key, not null, indexed
 `required_pledge_amount` | integer | not null
 `title` | string | not null
 `description` | text | not null
