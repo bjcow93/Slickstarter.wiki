@@ -68,5 +68,5 @@ column name | data type | details
 `title` | string | not null
 `description` | text | not null
 
-* index project_id
+* index on project_id
 * a reward belongs to a project
