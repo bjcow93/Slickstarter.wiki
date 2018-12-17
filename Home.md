@@ -1,6 +1,6 @@
 Welcome to the Slickstarter wiki!
 
-[Slickstarter Live]()
+[Slickstarter Live](https://slick-starter.herokuapp.com/#/)
 
 + [MVP List](mvp-list)
 + [Database Schema](schema)
