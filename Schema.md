@@ -15,10 +15,10 @@ column name | data type | details
 column name | data type | details
 ----------|-----------|-----------
 `id` | integer | primary key
-`name` | string | not null, indexed,
+`name` | string | not null, indexed
 
 * index on name
-* a category belongs to a project
+* a category has many projects
 
 ## `projects`
 column name | data type | details
@@ -35,7 +35,7 @@ column name | data type | details
 * index on user_id, title
 * projects belong to a user
 * a project has many backings
-* a project has many categories
+* a project belongs to many categories
 * a project has many rewards
 
 ## `projectsCategories`
